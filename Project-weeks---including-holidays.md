@@ -10,13 +10,9 @@
 
 ### Week #6 (20/10 -- 24/10)
 - AT away
-- Sitemap signoff
-- Style tile feedback
 
 ### Week #7 (27/10 -- 31/10)
 - SG away
-- Begin court records management build
-- Begin creative design 
 
 ### Week #8 (3/11 -- 7/11)
 
