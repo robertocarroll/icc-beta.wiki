@@ -12,7 +12,7 @@
 - AT away
 
 ### Week #7 (27/10 -- 31/10)
-- SG away
+- SG away on Mon, Thur, Fri
 
 ### Week #8 (3/11 -- 7/11)
 
