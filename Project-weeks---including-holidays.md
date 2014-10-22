@@ -10,6 +10,7 @@
 
 ### Week #6 (20/10 -- 24/10)
 - AT away
+- SG away on Thur 23rd
 
 ### Week #7 (27/10 -- 31/10)
 - SG away on Mon, Thur, Fri
