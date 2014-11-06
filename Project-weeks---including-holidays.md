@@ -18,11 +18,13 @@
 ### _Week #8 (3/11 -- 7/11)_
 
 ### Week #9 (10/11 -- 14/11)
+- KS away on Tues
 
 ### Week #10 (17/11 -- 21/11)
 
 ### Week #11 (24/11 -- 28/11)
 - SG away
+- KS away on Thurs, Fri
 
 ### Week #12 (1/12 -- 5/12)
 
