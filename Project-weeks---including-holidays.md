@@ -19,7 +19,7 @@
 
 ### Week #9 (10/11 -- 14/11)
 - KS away on Tues
-
+- JL Away Mon to Thur
 ### Week #10 (17/11 -- 21/11)
 
 ### Week #11 (24/11 -- 28/11)
