@@ -21,18 +21,19 @@
 - KS away on Tues
 - JL Away Mon to Thur
 
-### _Week #10 (17/11 -- 21/11)_
+### ~~Week #10 (17/11 -- 21/11)~~
 
-### Week #11 (24/11 -- 28/11)
+### _Week #11 (24/11 -- 28/11)_
 - SG away
 - KS away on Thurs, Fri
 - AT on training (available in the evenings)
 
 ### Week #12 (1/12 -- 5/12)
-AT-paternity leave (available in the evenings for work and during the day for quick emails)
+- AT-paternity leave (available in the evenings for work and during the day for quick emails)
 
 ### Week #13 (8/12 -- 12/12)
 AT-paternity leave (available in the evenings for work and during the day for quick emails)
+
 ### Week #14 (15/12 -- 19/12)
 AT-paternity leave (available in the evenings for work and during the day for quick emails)
 
