@@ -1,5 +1,5 @@
 ## Quicker, easier, clearer
-_Users from all groups must be able to find what they need easily and quickly. All communications must be clear and concise, crafted in a way which most people can understand. The ICC is the authoritative voice about the ICC.  _
+_Users from all groups must be able to find what they need easily and quickly. All communications must be clear and concise, crafted in a way which most people can understand. The ICC is the authoritative voice about the ICC._
 
 - [Jargone](http://robertocarroll.com/icc-beta/jargone/)
 - [Content checklist](http://robertocarroll.com/icc-beta/style-guide/content-checklist.html)
