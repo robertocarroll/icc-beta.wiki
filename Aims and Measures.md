@@ -11,7 +11,7 @@ _Users from all groups must be able to find what they need easily and quickly. A
 ## More vibrant, more human, more engaging
 _The ICC is an independent and impartial judicial institution, but its website must be more than a filing cabinet for legal decisions. The ICC website needs to provide context and explain the ICC work. Why does the ICC matter? Who has it helped and how has it affected their lives? Engage the user, listen to them and use each interaction as an opportunity to garner support for the ICC’s mission.   _
 
-- Satisfaction survey
+- [Satisfaction survey](/User-satisfaction-survey)
 - Bounce rate
 - [Visitor loyalty and recency](http://www.kaushik.net/avinash/i-got-no-ecommerce-how-do-i-measure-success/)
   - Visitor Loyalty: During the reporting time period how often do "people" ("visitors") visit my website?
