@@ -15,9 +15,9 @@ The ICC is an independent and impartial judicial institution, but its website mu
 - Bounce rate
 - [Visitor loyalty and recency](http://www.kaushik.net/avinash/i-got-no-ecommerce-how-do-i-measure-success/)
   - Visitor Loyalty: During the reporting time period how often do "people" ("visitors") visit my website?
-	- Visitor recency: How long has it been since a visitor last visited your website?
-	- Length of Visit: During the reporting period what is the quality of visit as represented by length of a visitor session in seconds.
-	- Depth of Visit: During a given time period what is the distribution of number of pages in each visit to the website.
+  - Visitor recency: How long has it been since a visitor last visited your website?
+  - Length of Visit: During the reporting period what is the quality of visit as represented by length of a visitor session in seconds.
+  - Depth of Visit: During a given time period what is the distribution of number of pages in each visit to the website.
 - Page depth
 
 ## More efficient, more effective
