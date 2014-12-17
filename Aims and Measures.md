@@ -1,5 +1,5 @@
 ## Quicker, easier, clearer
-Users from all groups must be able to find what they need easily and quickly. All communications must be clear and concise, crafted in a way which most people can understand. The ICC is the authoritative voice about the ICC.  
+_Users from all groups must be able to find what they need easily and quickly. All communications must be clear and concise, crafted in a way which most people can understand. The ICC is the authoritative voice about the ICC.  _
 
 - [Jargone](http://robertocarroll.com/icc-beta/jargone/)
 - [Content checklist](http://robertocarroll.com/icc-beta/style-guide/content-checklist.html)
@@ -9,7 +9,7 @@ Users from all groups must be able to find what they need easily and quickly. Al
 - Search logs
 
 ## More vibrant, more human, more engaging
-The ICC is an independent and impartial judicial institution, but its website must be more than a filing cabinet for legal decisions. The ICC website needs to provide context and explain the ICC work. Why does the ICC matter? Who has it helped and how has it affected their lives? Engage the user, listen to them and use each interaction as an opportunity to garner support for the ICC’s mission.   
+_The ICC is an independent and impartial judicial institution, but its website must be more than a filing cabinet for legal decisions. The ICC website needs to provide context and explain the ICC work. Why does the ICC matter? Who has it helped and how has it affected their lives? Engage the user, listen to them and use each interaction as an opportunity to garner support for the ICC’s mission.   _
 
 - Satisfaction survey
 - Bounce rate
@@ -21,7 +21,7 @@ The ICC is an independent and impartial judicial institution, but its website mu
 - Page depth
 
 ## More efficient, more effective
-Do as much as possible with as little as possible. Focus on the irreducible core: ICC does what only ICC can do. Every endeavour must answer a user need and have at least one measure of success, which will be monitored and reviewed over time.    
+_Do as much as possible with as little as possible. Focus on the irreducible core: ICC does what only ICC can do. Every endeavour must answer a user need and have at least one measure of success, which will be monitored and reviewed over time.    _
 
 - Measure and record the time taken to produce content
 - Click through rates from emails and Twitter
@@ -29,7 +29,7 @@ Do as much as possible with as little as possible. Focus on the irreducible core
 - [A/B testing](https://support.google.com/analytics/answer/1745147) 
 
 ## Accessible by everyone, everywhere
-Users must be able to access the website on “four screens” - laptop/PC, tablet, mobile and IPTV. It must cater for users with limited internet bandwidth and must work for people with disabilities, non-native En/Fr speakers. It must be built to withstand the rapid pace of technological change (ie, be based on web standards).
+_Users must be able to access the website on “four screens” - laptop/PC, tablet, mobile and IPTV. It must cater for users with limited internet bandwidth and must work for people with disabilities, non-native En/Fr speakers. It must be built to withstand the rapid pace of technological change (ie, be based on web standards)._
 
 - [Web Content Accessibility Guidelines (WCAG) 2.0](http://www.w3.org/TR/WCAG/)
 - [Google page speed](https://developers.google.com/speed/pagespeed/insights)
