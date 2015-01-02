@@ -34,9 +34,18 @@
 ### ~~Week #13 (8/12 -- 12/12)~~
 AT-paternity leave (available in the evenings for work and during the day for quick emails)
 
-### _Week #14 (15/12 -- 19/12)_
+### ~~Week #14 (15/12 -- 19/12)~~
 AT-paternity leave (available in the evenings for work and during the day for quick emails)
 
-### Week #15 (22/12 -- )
+### ~~Week #15 (22/12 -- 26/12 )~~
 
+### _Week #16 (29/12 -- 2/1 )_
+
+### Week #17 (5/1 -- 9/1 )
+
+### Week #18 (12/1 -- 16/1 )
+
+### Week #19 (19/1 -- 23/1 )
+
+### Week #20 (26/1 -- 30/1 )
 
